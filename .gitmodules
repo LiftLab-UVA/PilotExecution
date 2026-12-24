@@ -1,0 +1,3 @@
+[submodule "Pilot"]
+	path = Pilot
+	url = https://github.com/LiftLab-UVA/Pilot
